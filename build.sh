@@ -4,8 +4,8 @@
 set -e
 cd "$(dirname "$0")"
 
-VERSION_CODE="${VERSION_CODE:-5}"
-VERSION_NAME="${VERSION_NAME:-2.0.3}"
+VERSION_CODE="${VERSION_CODE:-6}"
+VERSION_NAME="${VERSION_NAME:-2.0.4}"
 MIN_SDK="${MIN_SDK:-24}"
 TARGET_SDK="${TARGET_SDK:-34}"
 
@@ -52,7 +52,7 @@ if [ ! -f debug.keystore ]; then
         -validity 10000 -dname "CN=Android Debug,O=Android,C=US" -noprompt
 fi
 
-APK="$OUT/Frosted-HD-Dark-2-IconPack.apk"
+APK="$OUT/Frosted HD Dark 2 IconPack from G1itched.apk"
 apksigner sign --ks debug.keystore --ks-pass pass:android --key-pass pass:android \
     --v4-signing-enabled false --min-sdk-version "$MIN_SDK" --out "$APK" "$OUT/aligned.apk"
 apksigner verify "$APK"

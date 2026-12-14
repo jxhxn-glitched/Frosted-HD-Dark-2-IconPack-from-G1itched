@@ -1,5 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <iconback img1="iconback_1" img2="iconback_2" img3="iconback_3" />
+    <iconmask img1="iconmask" />
+    <iconupon img1="iconupon" />
+    <scale factor="0.75" />
     <item component="ComponentInfo{com.openai.chatgpt/com.openai.chatgpt.MainActivity}" drawable="ic_chatgpt" />
     <item component="ComponentInfo{com.openai.chatgpt/com.openai.chatgpt.LauncherActivity}" drawable="ic_chatgpt" />
     <item component="ComponentInfo{com.anthropic.claude/com.anthropic.claude.mainactivity.MainActivity}" drawable="ic_claude" />

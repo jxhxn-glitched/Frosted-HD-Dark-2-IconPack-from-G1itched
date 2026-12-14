@@ -25,14 +25,14 @@
 | | |
 |---|---|
 | Package | `com.frostglass.dark108` |
-| Version | 2.0.3 (versionCode 5) |
+| Version | 2.0.4 (versionCode 6) |
 | Minimum Android | 7.0 (API 24) |
 | Target SDK | 34 |
-| APK size | 9.4 MiB |
+| APK size | 9.41 MiB |
 
 ## Install
 
-1. Download `Frosted-HD-Dark-2-IconPack.apk` from the Releases section of this repository or from the `releases/` folder.
+1. Download `Frosted HD Dark 2 IconPack from G1itched.apk` from the Releases section of this repository or from the `releases/` folder.
 2. Open the APK on your phone and install it. You may need to allow installs from your browser or file manager.
 3. Open the app once to see the intro and apply instructions.
 
@@ -46,7 +46,9 @@ For one app only: long-press the app → **Edit** → tap its icon → choose **
 
 ## Compatibility
 
-The manifest registers the standard ADW, Nova, and Apex icon-pack intents, plus `ACTION_PICK_ICON`. It is built for **Lawnchair**. Other launchers that support the ADW/Nova icon-pack format may also work.
+Lawnchair is the reference launcher and the one used for testing. The manifest also declares 22 intent filters covering 16 launcher formats (ADW, Nova, Apex, GO, Zero, Atom, TSF, Smart, Sony, Ion, mLauncher, Solo, Lawnchair Legacy, Moto, V, Nine, Turbo, +HOME, OnePlus and Projectivy pickers), so most launchers that support the ADW format can find the pack on their own.
+
+**67 launchers work out of the box**, 3 more need a one-time workaround (70 total), and 11 popular launchers have no icon-pack support at all. The full evidence-backed list, including what cannot work and why, is in [docs/LAUNCHER-COMPATIBILITY.md](docs/LAUNCHER-COMPATIBILITY.md).
 
 ## Build from source
 
@@ -67,7 +69,7 @@ The GitHub Actions workflow in `.github/workflows/build.yml` runs this build on 
 
 ```sh
 ANDROID_SDK_ROOT=/path/to/android-sdk ./build.sh
-# build/Frosted-HD-Dark-2-IconPack.apk
+# build/Frosted HD Dark 2 IconPack from G1itched.apk
 ```
 
 On Termux or another environment without `/usr/bin/env`, run `sh build.sh` instead.
