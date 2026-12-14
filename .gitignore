@@ -1,0 +1,20 @@
+# Gradle / Android
+.gradle/
+build/
+local.properties
+*.iml
+.idea/
+
+# Signing material — never commit or publish
+debug.keystore
+*.jks
+*.keystore
+
+# Build artifacts
+*.idsig
+*.apk
+!releases/*.apk
+
+# OS files
+.DS_Store
+Thumbs.db

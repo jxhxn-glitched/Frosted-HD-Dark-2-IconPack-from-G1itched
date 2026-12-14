@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Gl1tched</title>
+<meta name="claude:search" content="A premium minimal glitch intro that shows the small, light, widely spaced word Gl1tched on a pure black OLED background. The text blurs in, a soft light sweep passes over it, then a brief subtle RGB-split glitch fires before it fades and loops.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{color-scheme:dark;--dur:6s;--c1:#00e5ff;--c2:#ff2d6f}
+html,body{height:100%;margin:0;background:#000;overflow:hidden}
+body{display:grid;place-items:center}
+
+.g{
+  font:300 clamp(18px,4.8vw,30px)/1 "Helvetica Neue",Inter,"SF Pro Display",system-ui,sans-serif;
+  letter-spacing:.4em;padding-left:.4em;white-space:nowrap;user-select:none;
+  animation:e var(--dur) cubic-bezier(.2,.7,.2,1) infinite;
+}
+.t{
+  position:relative;display:inline-block;
+  color:transparent;
+  background:linear-gradient(100deg,#6f6f6f 38%,#fff 50%,#6f6f6f 62%) 120% 0/260% 100% no-repeat;
+  -webkit-background-clip:text;background-clip:text;
+  animation:j var(--dur) steps(1) infinite,s var(--dur) linear infinite;
+}
+.t::before,.t::after{
+  content:attr(data-t);position:absolute;left:0;top:0;opacity:0;
+  mix-blend-mode:screen;-webkit-text-fill-color:currentColor;
+}
+.t::before{color:var(--c1);animation:a var(--dur) steps(1) infinite}
+.t::after{color:var(--c2);animation:b var(--dur) steps(1) infinite}
+
+/* entrance, hold, exit */
+@keyframes e{
+  0%{opacity:0;filter:blur(10px);letter-spacing:1em}
+  20%{opacity:1;filter:blur(0);letter-spacing:.4em}
+  88%{opacity:1;filter:blur(0);letter-spacing:.4em}
+  100%{opacity:0;filter:blur(6px);letter-spacing:.46em}
+}
+/* light sweep 24-46% */
+@keyframes s{
+  0%,24%{background-position:120% 0}
+  46%,100%{background-position:-20% 0}
+}
+/* glitch bursts: 58-61% and 74-75% */
+@keyframes j{
+  0%,57%{transform:none}
+  58%{transform:translateX(-2px) skewX(10deg)}
+  59%{transform:translateX(3px)}
+  60%{transform:translateX(-1px) skewX(-8deg)}
+  61%,73%{transform:none}
+  74%{transform:translateX(2px) skewX(-6deg)}
+  75%,100%{transform:none}
+}
+@keyframes a{
+  0%,57%{opacity:0}
+  58%{opacity:.9;transform:translateX(-3px);clip-path:inset(0 0 58% 0)}
+  59%{transform:translateX(2px);clip-path:inset(46% 0 18% 0)}
+  60%{transform:translateX(-4px);clip-path:inset(20% 0 50% 0)}
+  61%,73%{opacity:0}
+  74%{opacity:.9;transform:translateX(3px);clip-path:inset(55% 0 0 0)}
+  75%,100%{opacity:0}
+}
+@keyframes b{
+  0%,57%{opacity:0}
+  58%{opacity:.9;transform:translateX(3px);clip-path:inset(55% 0 0 0)}
+  59%{transform:translateX(-2px);clip-path:inset(10% 0 55% 0)}
+  60%{transform:translateX(4px);clip-path:inset(42% 0 28% 0)}
+  61%,73%{opacity:0}
+  74%{opacity:.9;transform:translateX(-3px);clip-path:inset(0 0 60% 0)}
+  75%,100%{opacity:0}
+}
+@media (prefers-reduced-motion:reduce){
+  .g,.t,.t::before,.t::after{animation:none}
+  .t{background:none;color:#e8e8e8}
+}
+</style>
+</head>
+<body>
+<div class="g" role="img" aria-label="Gl1tched"><span class="t" data-t="Gl1tched">Gl1tched</span></div>
+</body>
+</html>
